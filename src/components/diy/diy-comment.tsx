@@ -1,0 +1,4 @@
+import React from 'react';
+import { cn } from '../../lib/utils';
+
+export const DiyComment = () => <div className="flex gap-4"><div className="w-10 h-10 rounded-full bg-[#f5f5f7] shrink-0"></div><div><div className="flex items-baseline gap-2"><h4 className="font-semibold">John Apple</h4><span className="text-xs text-[#86868b]">2 hours ago</span></div><p className="mt-1 text-[#1d1d1f]">This is absolutely incredible. The performance leap is noticeable immediately.</p><div className="flex gap-4 mt-2 text-sm text-[#86868b]"><button className="hover:text-[#1d1d1f]">Reply</button><button className="hover:text-[#1d1d1f]">Like (12)</button></div></div></div>;

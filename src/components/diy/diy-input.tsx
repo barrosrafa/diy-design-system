@@ -1,0 +1,24 @@
+import React from 'react';
+import { cn } from '../../lib/utils';
+
+export interface DiyInputProps extends React.InputHTMLAttributes<HTMLInputElement> {
+  error?: boolean;
+}
+
+export const DiyInput = React.forwardRef<HTMLInputElement, DiyInputProps>(
+  ({ className, error, type = "text", ...props }, ref) => {
+    return (
+      <input
+        type={type}
+        className={cn(
+          "flex h-10 w-full rounded-md border bg-white px-3 py-2 text-sm placeholder:text-gray-500 focus:outline-none focus:ring-2 disabled:cursor-not-allowed disabled:opacity-50 transition-colors",
+          error ? "border-red-500 focus:ring-red-500" : "border-gray-300 focus:ring-blue-500 focus:border-blue-500",
+          className
+        )}
+        ref={ref}
+        {...props}
+      />
+    );
+  }
+);
+DiyInput.displayName = "DiyInput";

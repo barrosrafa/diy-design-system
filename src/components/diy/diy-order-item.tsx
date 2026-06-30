@@ -1,0 +1,4 @@
+import React from 'react';
+import { cn } from '../../lib/utils';
+
+export const DiyOrderItem = () => <div className="border border-[#d2d2d7] rounded-3xl p-6"><div className="flex justify-between border-b border-[#d2d2d7] pb-4 mb-4 text-sm"><div className="text-[#86868b]">Order placed <br/><span className="text-[#1d1d1f] font-medium">Oct 12, 2026</span></div><div className="text-[#86868b]">Total <br/><span className="text-[#1d1d1f] font-medium">$2,148.00</span></div><div className="text-[#86868b]">Order # <br/><span className="text-[#0066cc] font-medium cursor-pointer">W123456789</span></div></div><div className="flex gap-4 items-center"><div className="w-16 h-16 bg-[#f5f5f7] rounded-xl"></div><div><h4 className="font-semibold">DIY Pro 14"</h4><p className="text-sm text-[#34c759] mt-1">Delivered Oct 15</p></div></div></div>;

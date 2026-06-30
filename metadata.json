@@ -1,0 +1,6 @@
+{
+  "name": "DIY Design System",
+  "description": "A high-performance, minimalist React design system inspired by Apple's design language. Built with Tailwind CSS v4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
