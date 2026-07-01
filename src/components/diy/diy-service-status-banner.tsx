@@ -14,3 +14,5 @@ export const ServiceStatusBanner = ({ status = 'all_clear', className }: any) =>
     </div>
   );
 };
+
+/** @alias ServiceStatusBanner */ export const DiyServiceStatusBanner = ServiceStatusBanner;

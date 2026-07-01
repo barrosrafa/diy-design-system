@@ -7,3 +7,4 @@ export const Select = React.forwardRef<HTMLSelectElement, React.SelectHTMLAttrib
     <svg className="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#86868b] pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
   </div>
 ));
+/** @alias Select */ export const DiySelect = Select;
