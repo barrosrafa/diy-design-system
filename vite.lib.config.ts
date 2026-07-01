@@ -12,7 +12,6 @@ export default defineConfig({
       include: ['src'],
       exclude: ['src/App.tsx', 'src/main.tsx'],
       tsconfigPath: './tsconfig.build.json',
-      bundleTypes: true,
     }),
   ],
   build: {
@@ -21,12 +20,11 @@ export default defineConfig({
       name: 'DiyDesignSystem',
       formats: ['es', 'cjs'],
       fileName: (format) => `index.${format === 'es' ? 'js' : 'cjs'}`,
+      cssFileName: 'style',   // → dist/style.css
     },
     rollupOptions: {
-      // React, ReactDOM e lucide-react nunca são embutidos — peer deps do consumidor
       external: ['react', 'react-dom', 'react/jsx-runtime', 'lucide-react'],
       output: {
-        // Tree-shaking por componente no modo ESM
         preserveModules: false,
         globals: {
           react: 'React',
@@ -36,11 +34,9 @@ export default defineConfig({
         },
       },
     },
-    // CSS emitido como dist/style.css (um único arquivo, sem code split)
     cssCodeSplit: false,
     cssMinify: true,
     sourcemap: true,
-    // Limpa dist antes de cada build
     emptyOutDir: true,
   },
   resolve: {

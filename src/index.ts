@@ -4,6 +4,10 @@
  * CSS: import 'diy-design-system/style.css' in your app root.
  */
 
+// Styles (consumers can also import 'diy-design-system/style.css' directly)
+export {}; // ensure module mode
+import './index.css';
+
 // Utils
 export { cn } from './lib/utils';
 
